@@ -53,7 +53,7 @@ Get an API key from https://aistudio.google.com/
 
 Set it in PowerShell:
 
-    AQ.Ab8RN6LK8-lg5Sl5HZcJlhUOr4KnEikqtcs0t9JpCMpeAojg6A="your_api_key_here"
+    $env:GEMINI_API_KEY = "YOUR_API_KEY"
 
 Alternatively, enter the key in the application sidebar.
 
